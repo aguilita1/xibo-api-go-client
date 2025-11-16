@@ -6,27 +6,30 @@ Based on the README requirements, I've developed a comprehensive plan to impleme
 
 ```
 xibo-cms-api-go-client/
-├── go.mod
-├── go.sum
-├── README.md (update existing)
+├── go.mod  (existing)
+├── go.sum  (existing)
+├── README.md (existing)
 ├── LICENSE (existing)
 ├── .gitignore (existing)
-├── .env.example
-├── Makefile
-├── .github/
+├── .env.example  (existing)
+├── Makefile  (existing)
+├── .github/  
 │   └── workflows/
-│       └── ci.yml
+│       └── ci.yml (existing)
 ├── pkg/
 │   └── xibocmsapi/
-│       ├── client.go           # Main client implementation
-│       ├── auth.go             # OAuth2 authentication module
-│       ├── http.go             # HTTP client layer with retry logic
-│       ├── errors.go           # Custom error types
-│       ├── config.go           # Configuration structures
-│       ├── types.go            # Common types and interfaces
-│       └── endpoints/          # API endpoint implementations
+│       ├── client.go (existing) # Main client implementation
+│       ├── client_test.go  (existing)
+│       ├── auth.go (existing)   # OAuth2 authentication module
+│       ├── auth_test.go (existing)
+│       ├── http.go (existing)   # HTTP client layer with retry logic
+│       ├── errors.go (existing) # Custom error types
+│       ├── config.go (existing) # Configuration structures
+│       ├── types.go (existing)  # Common types and interfaces
+│       └── endpoints/           # API endpoint implementations
 │           ├── miscellaneous.go
-│           ├── schedules.go
+│           ├── schedules_test.go (existing)
+│           ├── schedules.go (existing)
 │           ├── notifications.go
 │           ├── layouts.go
 │           ├── playlists.go
@@ -35,7 +38,8 @@ xibo-cms-api-go-client/
 │           ├── templates.go
 │           ├── resolutions.go
 │           ├── libraries.go
-│           ├── displays.go
+│           ├── displays_test.go  (existing)
+│           ├── displays.go  (existing)
 │           ├── display_groups.go
 │           ├── display_settings.go
 │           ├── datasets.go
@@ -49,23 +53,25 @@ xibo-cms-api-go-client/
 │           └── tags.go
 ├── internal/
 │   ├── models/                 # Request/Response structs
+│   │   ├── display_test.go  (existing)
+│   │   ├── display.go  (existing)
+│   │   ├── schedule_test.go  (existing)
+│   │   ├── schedule.go  (existing)
 │   │   └── [model files for each endpoint]
 │   └── utils/
-│       ├── logger.go
+│       ├── logger_test.go  (existing)
+│       ├── logger.go  (existing)
+│       ├── mapper_test.go  (existing)
+│       ├── mapper.go  (existing)
 │       └── helpers.go
 ├── tests/
-│   ├── unit/
-│   │   ├── auth_test.go
-│   │   ├── client_test.go
-│   │   └── endpoints/
-│   │       └── [test files for each endpoint]
 │   ├── integration/
 │   │   └── integration_test.go
 │   └── mocks/
 │       ├── http_mock.go
 │       └── auth_mock.go
 ├── examples/
-│   ├── basic_usage.go
+│   ├── basic_usage.go   (existing)
 │   ├── authentication.go
 │   ├── display_management.go
 │   └── content_management.go
